@@ -4,5 +4,9 @@
   "source": {
     "url": "https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt",
     "format": "abp"
-  }
+  },
+  "exclusions": [
+    "cdp.geotrust.com",
+    "status.geotrust.com"
+  ]
 }
