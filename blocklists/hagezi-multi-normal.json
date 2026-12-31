@@ -2,6 +2,6 @@
   "name": "HaGeZi - Multi NORMAL",
   "website": "https://github.com/hagezi/dns-blocklists",
   "source": {
-    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi.txt"
+    "url": "https://hagezi-mirror.dnsbunker.org/wildcard/multi.txt"
   }
 }

@@ -2,6 +2,6 @@
   "name": "HaGeZi - Multi ULTIMATE",
   "website": "https://github.com/hagezi/dns-blocklists",
   "source": {
-    "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate.txt"
+    "url": "https://hagezi-mirror.dnsbunker.org/wildcard/ultimate.txt"
   }
 }
